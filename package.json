@@ -26,7 +26,7 @@
         "vue": "^3.5.46",
         "vue-confetti-explosion": "^1.0.2",
         "vue-i18n": "^11.4.24",
-        "vue-router": "^5.5.1",
+        "vue-router": "^5.5.3",
         "vuetify": "^4.3.5"
     },
     "devDependencies": {
