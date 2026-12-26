@@ -27,7 +27,7 @@
         "vue-confetti-explosion": "^1.0.2",
         "vue-i18n": "^11.4.24",
         "vue-router": "^5.7.6",
-        "vuetify": "^4.4.0"
+        "vuetify": "^4.4.1"
     },
     "devDependencies": {
         "@eslint/js": "^10.0.1",
